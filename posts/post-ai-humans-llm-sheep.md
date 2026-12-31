@@ -2,7 +2,7 @@
 title: "Do post-AI humans dream of LLM sheep?"
 date: 2026-12-31
 slug: post-ai-humans-llm-sheep
-status: unlisted
+status: published
 ---
 
 I've been having a bunch of incoherent thoughts around LLMs in my line of work (software engineering) and the inability to make them coherent has been eating at my soul. Inwardly, I think I am just in a suspended burnout that won't fully resolve one way or another.

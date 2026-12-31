@@ -2,7 +2,7 @@
 title: "Doesn't matter, will still read code"
 date: 2026-12-31
 slug: will-read-code
-status: unlisted
+status: published
 ---
 
 One of my SWE agent skills used to be called _human in the loop_. The skill was just getting the agent to propose a plan along with its corresponding [diff](https://opensource.com/article/18/8/diffs-patches) which I, the human, would read and approve (or suggest amends).
